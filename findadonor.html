@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find a Donor | Wisdom Blood Donor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-item"> Urgent: A+ Blood needed at City Hospital. Call 123-456-7890 immediately! &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;  Donate Blood on 25th Dec Camp &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; "Every Drop Counts!"</div>
+        </div>
+    </div>
+    <nav>
+        <div class="logo"><i class="fa-solid fa-heart-pulse"></i> WISDOM </div>
+        <div class="menu-toggle" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+        <div class="nav-links" id="navLinks">
+            <a href="index.html"><button class="nav-btn">Home</button></a>
+            <a href="about.html"><button class="nav-btn">About Us</button></a>
+            <a href="blogs.html"><button class="nav-btn">Blogs</button></a>
+            <a href="becomeadonor.html"><button class="nav-btn">Become a Donor</button></a>
+            <a href="findadonor.html"><button class="nav-btn btn-cta-nav">Find a donor</button></a>
+        </div>
+    </nav>
+
+    <section id="find" class="section-2">
+        <div class="section-header">
+            <h1>Find a <span>Donor</span></h1>
+            <p>Enter the required blood group and location to find available donors instantly.</p>
+        </div>
+
+        <div class="search-bar">
+            <div style="flex: 1;">
+                <label>Blood Group</label>
+                <select id="searchBloodGroup" class="form-control">
+                    <option value="">Any Group</option>
+                    <option value="A+">A+</option>
+                    <option value="A-">A-</option>
+                    <option value="B+">B+</option>
+                    <option value="B-">B-</option>
+                    <option value="O+">O+</option>
+                    <option value="O-">O-</option>
+                    <option value="AB+">AB+</option>
+                    <option value="AB-">AB-</option>
+                </select>
+            </div>
+            <div style="flex: 1;">
+                <label>City/Area</label>
+                <select id="searchCity" class="form-control">
+                    <option value="">Select City</option>
+                    <option value="Karachi">Karachi</option>
+                    <option value="Lahore">Lahore</option>
+                    <option value="Islamabad">Islamabad</option>
+                    <option value="Faisalabad">Faisalabad</option>
+                    </select>
+            </div>
+            <button class="btn-primary" type="button" onclick="filterDonors()" style="padding: 12px 25px; margin-top: 5px;">
+                <i class="fa-solid fa-magnifying-glass"></i> Search
+            </button>
+        </div>
+
+        <h3 style="margin-bottom: 25px; color: var(--text-main);">Available Donors (Simulated)</h3>
+        
+        <div class="donor-grid" id="donorContainer">
+            
+            <div class="donor-card" data-blood="O+" data-city="Lahore">
+                <div class="blood-drop"><span>O+</span></div>
+                <div>
+                    <strong>Mubeen</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Lahore - Available </p>
+                    <a href="tel:03001234567" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="O+" data-city="Lahore">
+                <div class="blood-drop"><span>O+</span></div>
+                <div>
+                    <strong>Areeba</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Lahore - Available now</p>
+                    <a href="tel:03001234567" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="A+" data-city="Karachi">
+                <div class="blood-drop"><span>A+</span></div>
+                <div>
+                    <strong>Muneeb</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Karachi - Available now</p>
+                    <a href="tel:03001234567" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="AB+" data-city="Karachi">
+                <div class="blood-drop"><span>AB+</span></div>
+                <div>
+                    <strong>Rooha</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Karachi - Available now</p>
+                    <a href="tel:03001234567" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="A-" data-city="Karachi">
+                <div class="blood-drop"><span>A-</span></div>
+                <div>
+                    <strong>Ghazia</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Karachi - Available now</p>
+                    <a href="tel:03001234567" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="O+" data-city="Karachi">
+                <div class="blood-drop"><span>O+</span></div>
+                <div>
+                    <strong>Abdullah</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Karachi - Available now</p>
+                    <a href="tel:03001234567" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="O+" data-city="Karachi">
+                <div class="blood-drop"><span>O+</span></div>
+                <div>
+                    <strong>Fahad Malik</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Karachi - Available now</p>
+                    <a href="tel:03001234567" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="B-" data-city="Lahore">
+                <div class="blood-drop"><span>B-</span></div>
+                <div>
+                    <strong>Sana Tariq</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Lahore - Available </p>
+                    <a href="tel:03337654321" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="A+" data-city="Islamabad">
+                <div class="blood-drop"><span>A+</span></div>
+                <div>
+                    <strong>Imran Zafar</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Islamabad - Available</p>
+                    <a href="tel:03211122334" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+            <div class="donor-card" data-blood="AB+" data-city="Karachi">
+                <div class="blood-drop"><span>AB+</span></div>
+                <div>
+                    <strong>Aisha Qureshi</strong>
+                    <p style="font-size: 0.9rem; color: var(--text-muted); margin: 0;">Karachi - Available now</p>
+                    <a href="tel:03450099887" class="contact-link"><i class="fa-solid fa-phone"></i> Contact</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom: 15px;"><i class="fa-solid fa-heart-pulse"></i> WISDOM </div>
+                <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 90%;">
+                    A non-profit dedicated to connecting life-saving blood donors with patients in critical need, one drop at a time.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="becomeadonor.html">Become a Donor</a>
+                    <a href="findadonor.html">Find a Donor</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Legal & Support</h3>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Contact Support</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;"><i class="fa-solid fa-location-dot" style="color: var(--primary); margin-right: 8px;"></i> PIA Society, Johar Town, Lahore </p>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;"><i class="fa-solid fa-phone" style="color: var(--primary); margin-right: 8px;"></i> +92 300 4516591</p>
+                <p style="color: var(--text-muted); font-size: 0.9rem;"><i class="fa-solid fa-envelope" style="color: var(--primary); margin-right: 8px;"></i> wisdomblooddonor@gmail.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Wisdom Blood Donor. All Rights Reserved. Designed for a cause.
+        </div>
+    </footer>
+    
+    <a href="https://wa.me/923004516944" class="whatsapp-btn" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        function toggleMenu() {
+            let navLinks = document.getElementById("navLinks");
+            navLinks.classList.toggle("active");
+        }
+
+        function filterDonors() {
+            let selectedBlood = document.getElementById('searchBloodGroup').value;
+            let selectedCity = document.getElementById('searchCity').value;
+            
+            let cards = document.querySelectorAll('.donor-card');
+
+            cards.forEach(card => {
+                let cardBlood = card.getAttribute('data-blood');
+                let cardCity = card.getAttribute('data-city');
+
+                let bloodMatch = (selectedBlood === "" || selectedBlood === cardBlood);
+                let cityMatch = (selectedCity === "" || selectedCity === cardCity);
+
+                if (bloodMatch && cityMatch) {
+                    card.style.display = ""; 
+                } else {
+                    card.style.display = "none"; 
+                }
+            });
+        }
+    </script>
+</body>
+</html>

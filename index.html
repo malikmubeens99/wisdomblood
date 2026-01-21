@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisdom Blood Donor</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+</head>
+<body>
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-item"> Urgent: A+ Blood needed at City Hospital. Call 123-456-7890 immediately! &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;  Donate Blood on 25th Dec Camp &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp; "Every Drop Counts!"</div>
+        </div>
+    </div>
+    
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-heart-pulse"></i>WISDOM
+           </div>
+        <div class="menu-toggle" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+        
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">
+                <button class="nav-btn active">Home</button>
+            </a>
+            <a href="about.html">
+                <button class="nav-btn">About Us</button>
+            </a>
+            <a href="blogs.html">
+                <button class="nav-btn">Blogs</button>
+            </a>
+            <a href="becomeadonor.html">
+                <button class="nav-btn">Become a Donor</button>
+            </a>
+            <a href="findadonor.html">
+                <button class="nav-btn btn-cta-nav">Find a donor</button>
+            </a>
+        </div>
+    </nav>
+    
+    <section id="home" class="section active" style="display: block;">
+        <div class="section-header">
+            <h1>"Save a Life"<br><span>Every Drop Counts.</span></h1>
+            <p>Join the movement. Connect securely with donors and help those in critical need.</p>
+            <br>
+            <a href="findadonor.html">
+            <button class="btn-primary" >Start Saving Lives</button>
+        </a>
+        </div>
+
+        <h2 class="section-title">Our Features</h2>
+        <div class="card-row">
+            <div class="feature-card">
+                <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                <h3>Nearby Search</h3>
+                <p>Find blood donors in your immediate vicinity quickly during emergencies.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-box"><i class="fa-solid fa-shield-heart"></i></div>
+                <h3>Verified Donors</h3>
+                <p>We ensure a safe environment by verifying basic donor details.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-box"><i class="fa-solid fa-bell"></i></div>
+                <h3>Instant Alerts</h3>
+                <p>Donors get notified immediately when a blood request matches their profile.</p>
+            </div>
+        </div>
+
+        <div class="vision-wrapper">
+            <div class="vision-text">
+                <h2>We envision a world without <br><span>shortages.</span></h2>
+                <p>
+                    Imagine a world where no surgery is delayed, and no family has to beg for life-saving blood. 
+                    We are building a chain of kindness, one drop at a time. It's not just about donating blood; 
+                    it's about giving someone another birthday, another anniversary, another chance to smile.
+                </p>
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <h3>5k+</h3>
+                        <small>Lives Saved</small>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <small>Non-Profit</small>
+                    </div>
+                </div>
+            </div>
+            <div class="vision-visual">
+                <div class="blob-image">
+                    <img src="ss.png" alt="Heart Care">
+                </div>
+                <div class="floating-card">
+                    <i class="fa-solid fa-heart-circle-check"></i>
+                    <span>Safe & Secure</span>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 80px;">Who Can Donate?</h2>
+        <div class="eligibility-grid">
+            <div class="eligibility-card">
+                <div class="eli-icon"><i class="fa-solid fa-address-card"></i></div>
+                <h4>Age Factor</h4>
+                <p>You must be between <strong>18 and 60 years</strong> old to ensure safety for both you and the receiver.</p>
+            </div>
+
+            <div class="eligibility-card">
+                <div class="eli-icon"><i class="fa-solid fa-weight-scale"></i></div>
+                <h4>Weight Check</h4>
+                <p>A minimum weight of <strong>50kg (110lbs)</strong> is required to tolerate the volume of blood taken.</p>
+            </div>
+
+            <div class="eligibility-card">
+                <div class="eli-icon"><i class="fa-solid fa-clock-rotate-left"></i></div>
+                <h4>Time Gap</h4>
+                <p>You must have a gap of at least <strong>3 months</strong> since your last blood donation.</p>
+            </div>
+
+            <div class="eligibility-card">
+                <div class="eli-icon"><i class="fa-solid fa-stethoscope"></i></div>
+                <h4>Health Status</h4>
+                <p>Must be free from major surgeries, HIV, Hepatitis, or other infectious diseases.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 80px;">Real Life Heroes</h2>
+        <div class="heroes-grid">
+            <div class="hero-card">
+                <div class="hero-icon-bubble">
+                    <i class="fa-solid fa-medal"></i>
+                </div>
+                <span class="hero-badge-modern">30+ Donations</span>
+                <h3>Sultan</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">"I donate because I know what it feels like to wait for help. It's my way of giving back."</p>
+            </div>
+            <div class="hero-card">
+                <div class="hero-icon-bubble">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+                <span class="hero-badge-modern">Golden Donor</span>
+                <h3>Khizra Javed</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">"A single hour of my time can save three lives. That is the best investment I can make."</p>
+            </div>
+            <div class="hero-card">
+                <div class="hero-icon-bubble">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <span class="hero-badge-modern">Organizer</span>
+                <h3>Sapna</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">"Organizing camps in universities helps the youth realize their power to save lives."</p>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 80px;">Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <details class="faq-item">
+                <summary class="faq-question">
+                    Is it safe to donate blood?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="faq-answer" style="display: block; max-height: none;">
+                    <p>Yes, it is completely safe. We use sterile, disposable needles for every donor. You cannot contract any disease by donating blood.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    How long does the process take?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="faq-answer" style="display: block; max-height: none;">
+                    <p>The actual donation takes about 10-15 minutes. However, the entire process, including registration and a brief medical checkup, takes about 45 minutes.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    Does donating blood make you weak?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="faq-answer" style="display: block; max-height: none;">
+                    <p>No. Your body replaces the lost fluid within 24 hours and the red blood cells within a few weeks. You can resume normal activities immediately after.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    Can I donate if I am taking medication?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </summary>
+                <div class="faq-answer" style="display: block; max-height: none;">
+                    <p>It depends on the medication. Please consult with the doctor present at the donation center before donating.</p>
+                </div>
+            </details>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 80px;">Inspiring Stories</h2>
+        <div class="card-row stories-container">
+            <div class="story-card">
+                <div class="story-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="story-header">
+                    <h4>Ahmed Khan</h4>
+                    <small>Recipient - Lahore</small>
+                </div>
+                <p class="story-content">"Wisdom Blood Donor society connected me to a donor in 15 minutes. They literally saved my life."</p>
+            </div>
+
+            <div class="story-card">
+                <div class="story-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="story-header">
+                    <h4>Sarah Ali</h4>
+                    <small>Donor - Karachi</small>
+                </div>
+                <p class="story-content">"Donating blood makes me feel like a hero. The process was so smooth and easy. I'll do it again!"</p>
+            </div>
+
+            <div class="story-card">
+                <div class="story-avatar"><i class="fa-solid fa-user"></i></div>
+                <div class="story-header">
+                    <h4>Bilal Raza</h4>
+                    <small>Volunteer - Islamabad</small>
+                </div>
+                <p class="story-content">"Seeing the smiles on patients' faces motivates me to organize camps every month. It's rewarding."</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom: 15px;"><i class="fa-solid fa-heart-pulse"></i> WISDOM </div>
+                <p style="color: var(--text-muted); font-size: 0.9rem; max-width: 90%;">
+                    A non-profit dedicated to connecting life-saving blood donors with patients in critical need, one drop at a time.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="blogs.html">Blogs</a>
+                    <a href="becomeadonor.html">Become a Donor</a>
+                    <a href="findadonor.html">Find a Donor</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Legal & Support</h3>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Contact Support</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;"><i class="fa-solid fa-location-dot" style="color: var(--primary); margin-right: 8px;"></i> PIA Society, Johar Town, Lahore </p>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;"><i class="fa-solid fa-phone" style="color: var(--primary); margin-right: 8px;"></i> +92 300 4516591</p>
+                <p style="color: var(--text-muted); font-size: 0.9rem;"><i class="fa-solid fa-envelope" style="color: var(--primary); margin-right: 8px;"></i> wisdomblooddonor@gmail.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Wisdom Blood Donor. All Rights Reserved. Designed for a cause.
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+
+    <a href="https://wa.me/923004516944" class="whatsapp-btn" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+</html>
